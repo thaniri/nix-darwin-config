@@ -120,6 +120,7 @@
             "bitwarden"
             "orbstack"
             "ghostty"
+            "claude-code"
           ];
         };
 
