@@ -110,6 +110,8 @@
         homebrew = {
           enable = true;
           onActivation.cleanup = "zap";
+          # Upgrade outdated formulae & casks on every rebuild
+          onActivation.upgrade = true;
           brews = [
             "pi-coding-agent"
           ];
