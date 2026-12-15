@@ -114,6 +114,7 @@
           onActivation.upgrade = true;
           brews = [
             "pi-coding-agent"
+            "gnupg"
           ];
           casks = [
             "firefox"
