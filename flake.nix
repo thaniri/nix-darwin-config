@@ -86,6 +86,8 @@
           pkgs.vim
           pkgs.lazygit
           pkgs.delta
+          pkgs.kubernetes-helm
+          pkgs.kubectl
           pkgs.kind
           pkgs.awscli2
           pkgs.aws-vault
